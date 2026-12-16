@@ -1,5 +1,5 @@
 // Offline cache for the metronome. Bump VERSION when files change.
-const VERSION='metronome-v1';
+const VERSION='metronome-v2';
 const FILES=['./','index.html','fonts.css','manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png','favicon-32.png',
  'fonts/Barlow-400.woff2','fonts/Barlow-500.woff2','fonts/Barlow-600.woff2','fonts/BarlowCondensed-600.woff2','fonts/BarlowCondensed-700.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
